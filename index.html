@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AVATR — Intelligent Luxury Electric & Store</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2318181b'/%3E%3Cstop offset='100%25' stop-color='%2309090b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M32 11L13 50h8.4l3.5-7.4h14.2l3.5 7.4H51L32 11zm-4.2 24.6L32 26.2l4.2 9.4h-8.4z' fill='%23ffffff'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="AVATR Bosh sahifa">
+        <span class="brand-mark-box" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+            <path d="M16 3.5L4.5 27H11.1L16 16.4L20.9 27H27.5L16 3.5Z" fill="currentColor" />
+            <circle cx="16" cy="23.5" r="2.2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text-group">
+          <span class="brand-wordmark">AVATR</span>
+          <span class="brand-tagline">MOTORS</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Asosiy menyu">
+        <a href="#overview">Overview</a>
+        <a href="#catalog">Mashinalar</a>
+        <a href="#film">Video</a>
+        <a href="#models">AVATR 12</a>
+        <a href="#technology">Texnologiya</a>
+        <a href="#contact">Aloqa</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger-btn" id="openCartBtn" aria-label="Korzinani ochish">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span>Korzina</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <button type="button" class="btn btn-light btn-sm" data-open-modal="test-drive">
+          Test Drive
+        </button>
+
+        <button type="button" class="burger-btn" id="burgerBtn" aria-label="Menyuni ochish" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#overview">Overview</a>
+      <a href="#catalog">Mashinalar</a>
+      <a href="#film">Video</a>
+      <a href="#models">AVATR 12</a>
+      <a href="#technology">Texnologiya</a>
+      <a href="#contact">Aloqa</a>
+      <button type="button" class="btn btn-light btn-sm" data-open-modal="test-drive">
+        Test Drive
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="overview">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AVATR DESIGN</p>
+          <h1 class="hero-title">Experience the Future of Intelligent Mobility With Vision, Luxury & Performance.</h1>
+          <p class="hero-desc">
+            Futuristik aerodinamika, aqlli salon va yuqori tezlikdagi elektr quvvati bir joyda.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#catalog" class="btn btn-light">
+              <span>Mashinalarni ko‘rish</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-ghost" data-open-modal="test-drive">Buyurtma berish</button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=80"
+            alt="AVATR elektr sedani"
+            class="hero-car-img"
+          />
+        </div>
+      </div>
+
+      <div class="hero-watermark" aria-hidden="true">AVATR</div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-preview-card">
+          <img
+            src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=900&q=80"
+            alt="AVATR old qismi"
+          />
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number" data-target="90" data-suffix="+">0+</div>
+            <div class="stat-label">Global Bozorlar</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="5" data-suffix="M">0M</div>
+            <div class="stat-label">Sinov Kilometrlari</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="10" data-suffix="+">0+</div>
+            <div class="stat-label">Dizayn Mukofotlari</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sotuvdagi Mashinalar Katalogi -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow-dark">AVATR SHOWROOM</p>
+            <h2>Sotuvdagi Mashinalar Turlari</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Mashina turlari">
+            <button type="button" class="filter-btn active" data-filter="all">Barchasi</button>
+            <button type="button" class="filter-btn" data-filter="sedan">Gran Coupe / Sedan</button>
+            <button type="button" class="filter-btn" data-filter="suv">Smart SUV</button>
+            <button type="button" class="filter-btn" data-filter="sport">Performance</button>
+          </div>
+        </div>
+
+        <div class="cars-grid" id="carsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Feature Split Section -->
+    <section class="split-section">
+      <div class="container split-grid">
+        <div class="split-media">
+          <img
+            src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1200&q=80"
+            alt="AVATR hashamatli saloni"
+          />
+        </div>
+        <div class="split-content">
+          <p class="eyebrow-dark">INTERIOR</p>
+          <h2>The Future Of Luxury is Electric</h2>
+          <p>
+            Har bir detal sokin aniqlik asosida yaratilgan — yumshoq charm qoplamalar, panoramik ko‘rinish va aqlli boshqaruv tizimi.
+          </p>
+          <button type="button" class="btn btn-dark" data-open-modal="interior">Salonni ko‘rish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- O'rtadagi Video Section (Avtomatik tanaffus + qayta aylanish) -->
+    <section class="video-section" id="film">
+      <div class="container">
+        <div class="video-card">
+          <div class="video-header">
+            <div>
+              <p class="eyebrow">MOTION FILM</p>
+              <h2>AVATR Harakatda</h2>
+            </div>
+            <div class="video-status-bar">
+              <span class="status-dot" id="videoStatusDot"></span>
+              <span id="videoStatusText">Ijro etilmoqda</span>
+              <button type="button" class="btn btn-light btn-xs" id="videoToggleBtn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="6" y="4" width="4" height="16"></rect>
+                  <rect x="14" y="4" width="4" height="16"></rect>
+                </svg>
+                <span>Pauza / Davom etish</span>
+              </button>
+              <button type="button" class="btn btn-ghost btn-xs" id="videoReplayBtn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="1 4 1 10 7 10"></polyline>
+                  <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+                </svg>
+                <span>Qayta boshlash</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="video-frame">
+            <video
+              id="avatrFilm"
+              playsinline
+              muted
+              preload="auto"
+              poster="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=80"
+            >
+              <source src="video.mp4" type="video/mp4" />
+              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+            </video>
+
+            <div class="video-pause-overlay" id="videoPauseOverlay" hidden>
+              <div class="pause-box">
+                <p class="pause-title">Video avtomatik tanaffusda</p>
+                <p class="pause-sub">
+                  Qayta boshlanishigacha: <strong id="pauseCountdown">4.0s</strong>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Showcase Carousel Section -->
+    <section class="showcase-section" id="models">
+      <div class="container">
+        <div class="showcase-box">
+          <p class="eyebrow">NEW AVATR 12</p>
+          <p class="showcase-sub">Gran Coupe • Smart Drive</p>
+
+          <div class="carousel-stage">
+            <button type="button" class="carousel-btn prev" id="prevSlideBtn" aria-label="Oldingi slayd">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+
+            <div class="carousel-viewport">
+              <div class="carousel-track" id="carouselTrack">
+                <div class="carousel-slide">
+                  <img
+                    src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1200&q=80"
+                    alt="AVATR 12 Obsidian Grey"
+                    data-title="AVATR 12 — Obsidian Grey"
+                    data-sub="Dual Motor AWD • 700 km zaxira masofasi"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1200&q=80"
+                    alt="AVATR 12 Aero Profile"
+                    data-title="AVATR 12 — Aero Profile"
+                    data-sub="Pnevmatik podveska • 0–100 km/soat: 3.9s"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80"
+                    alt="AVATR 12 Night Edition"
+                    data-title="AVATR 12 — Night Edition"
+                    data-sub="Matrix LED • Aqlli kokpit"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="carousel-btn next" id="nextSlideBtn" aria-label="Keyingi slayd">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <p class="slide-caption" id="slideCaption">AVATR 12 — Obsidian Grey • Dual Motor AWD • 700 km zaxira masofasi</p>
+
+          <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Slayd ko‘rsatkichlari">
+            <button type="button" class="dot active" data-slide="0" aria-label="Slayd 1"></button>
+            <button type="button" class="dot" data-slide="1" aria-label="Slayd 2"></button>
+            <button type="button" class="dot" data-slide="2" aria-label="Slayd 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Feature Section -->
+    <section class="tech-section" id="technology">
+      <div class="container tech-grid">
+        <div class="tech-copy">
+          <p class="eyebrow-dark">INTELLIGENCE</p>
+          <h2>Power That Thinks Ahead.</h2>
+          <p>
+            Moslashuvchan avtopilot, real vaqtda yo‘l tahlili va o‘ta tezkor quvvatlash texnologiyasi uzoq masofali sayohatlar uchun yaratilgan.
+          </p>
+          <button type="button" class="btn btn-dark" data-open-modal="tech">Texnologiyalar</button>
+        </div>
+
+        <div class="tech-media">
+          <img
+            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+            alt="AVATR kupe profili"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2x2 Feature Grid -->
+    <section class="features-grid-section" id="showcase">
+      <div class="container">
+        <div class="bento-grid">
+          <article class="bento-card">
+            <img
+              src="cookpit.avif"
+              alt="Panoramic Cockpit Display"
+            />
+            <div class="bento-overlay">
+              <h3>Panoramic Cockpit</h3>
+              <p>Keng ekranli boshqaruv paneli va ovozli yordamchi.</p>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <img
+              src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80"
+              alt="Smart Driving Sensors"
+            />
+            <div class="bento-overlay">
+              <h3>Smart Driving Assist</h3>
+              <p>LiDAR va ko‘p sensorli xavfsizlik tizimi.</p>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <img
+              src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=900&q=80"
+              alt="Acoustic Cabin Craft"
+            />
+            <div class="bento-overlay">
+              <h3>Acoustic Cabin Craft</h3>
+              <p>Shovqindan himoyalangan sokin va premium salon.</p>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <img
+              src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80"
+              alt="Ultra-Fast Charging"
+            />
+            <div class="bento-overlay">
+              <h3>Ultra-Fast Charging</h3>
+              <p>800V yuqori kuchlanishli tezkor quvvatlash tizimi.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-top">
+      <div class="footer-brand-col">
+        <a href="#top" class="brand-logo footer-brand-logo" aria-label="AVATR Bosh sahifa">
+          <span class="brand-mark-box dark-box" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 32 32" fill="none">
+              <path d="M16 3.5L4.5 27H11.1L16 16.4L20.9 27H27.5L16 3.5Z" fill="currentColor" />
+              <circle cx="16" cy="23.5" r="2.2" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-text-group">
+            <span class="brand-wordmark">AVATR</span>
+            <span class="brand-tagline">MOTORS</span>
+          </span>
+        </a>
+        <h2>Let's Create Something Extraordinary Together</h2>
+        <p>
+          Yangi AVATR modellari, narxlar va test-drayv tadbirlari haqida birinchi bo‘lib xabardor bo‘ling.
+        </p>
+        <button type="button" class="btn btn-dark" data-open-modal="test-drive">Bog‘lanish</button>
+      </div>
+
+      <div class="footer-right-col">
+        <p class="newsletter-label">Yangiliklarga obuna bo‘ling</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <label for="newsletterEmail" class="sr-only">Email manzil</label>
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="Email manzilingizni kiriting"
+            required
+          />
+          <button type="submit" class="btn btn-dark btn-sm" aria-label="Obuna bo‘lish">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </form>
+        <p class="form-feedback" id="newsletterFeedback" aria-live="polite"></p>
+
+        <div class="footer-links-grid">
+          <div>
+            <h4>Kompaniya</h4>
+            <ul>
+              <li><a href="#overview">Biz haqimizda</a></li>
+              <li><a href="#catalog">Mashinalar</a></li>
+              <li><a href="#technology">Texnologiya</a></li>
+              <li><a href="#showcase">Galereya</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Yordam</h4>
+            <ul>
+              <li><a href="#contact">Markazlar</a></li>
+              <li><a href="#contact">Quvvatlash</a></li>
+              <li><a href="#contact">Kafolat</a></li>
+              <li><a href="#contact">Servis</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Ma'lumot</h4>
+            <ul>
+              <li><a href="#contact">Maxfiylik</a></li>
+              <li><a href="#contact">Shartlar</a></li>
+              <li><a href="#contact">Kredit / Lizing</a></li>
+              <li><a href="#contact">Aloqa</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 AVATR. Barcha huquqlar himoyalangan.</span>
+      <span>Intelligent Electric Mobility</span>
+    </div>
+  </footer>
+
+  <!-- Korzina (Cart Drawer) -->
+  <div class="cart-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Xarid korzinasi" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <div class="cart-title-wrap">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <h3>Sizning Korzinangiz</h3>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeCartBtn" aria-label="Korzinani yopish">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-items-list" id="cartItemsList"></div>
+
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Jami summa:</span>
+        <strong id="cartTotalPrice">$0</strong>
+      </div>
+      <button type="button" class="btn btn-dark full-width" id="checkoutBtn">
+        Buyurtmani rasmiylashtirish
+      </button>
+      <p class="form-feedback" id="cartCheckoutFeedback" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <!-- Mashina Yurish / 0–100+ km/soat Test Track Modali -->
+  <div class="modal-backdrop" id="driveSimModal" hidden>
+    <div class="drive-sim-card" role="dialog" aria-modal="true" aria-labelledby="driveCarTitle">
+      <button type="button" class="icon-close-btn modal-top-close" id="closeDriveSimBtn" aria-label="Yopish">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <p class="eyebrow">REAL-TIME ACCELERATION TEST</p>
+      <h3 id="driveCarTitle">AVATR 12 Performance</h3>
+      <p class="drive-subtitle" id="driveCarSpecs">0–100 km/soat: 3.9 soniya • Quvvat: 578 ot kuchi</p>
+
+      <div class="speed-dashboard">
+        <div class="speed-box">
+          <span class="speed-value" id="liveSpeedValue">0</span>
+          <span class="speed-unit">km/soat</span>
+        </div>
+        <div class="speed-box">
+          <span class="speed-value" id="liveTimerValue">0.0</span>
+          <span class="speed-unit">soniya</span>
+        </div>
+        <div class="speed-box">
+          <span class="speed-status" id="driveStatusLabel">Tayyor</span>
+          <span class="speed-unit">Holat</span>
+        </div>
+      </div>
+
+      <div class="road-track">
+        <div class="road-lines"></div>
+        <div class="moving-car-wrapper" id="movingCarWrapper">
+          <img id="movingCarImg" src="" alt="Harakatlanayotgan mashina" />
+        </div>
+        <div class="finish-flag">100+ km/h</div>
+      </div>
+
+      <div class="drive-controls">
+        <button type="button" class="btn btn-light" id="startDriveBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+          <span>Gazni bosish (Yurish)</span>
+        </button>
+        <button type="button" class="btn btn-ghost" id="resetDriveBtn">Qayta boshlash</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Umumiy Info / Test Drive Modali -->
+  <div class="modal-backdrop" id="infoModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="icon-close-btn modal-top-close" id="closeModalBtn" aria-label="Yopish">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <p class="eyebrow-dark" id="modalTag">AVATR EXPERIENCE</p>
+      <h3 id="modalTitle">Test Drive ga yozilish</h3>
+      <p id="modalDesc">Ismingiz va telefon/emailingizni qoldiring, mutaxassisimiz bog‘lanadi.</p>
+
+      <form class="modal-form" id="modalForm">
+        <input type="text" id="modalName" placeholder="To‘liq ismingiz" required />
+        <input type="text" id="modalContact" placeholder="Telefon raqam yoki Email" required />
+        <button type="submit" class="btn btn-dark">So‘rov yuborish</button>
+      </form>
+      <p class="form-feedback" id="modalFeedback" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Toast xabarnoma -->
+  <div class="toast-notification" id="toastNotification" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
